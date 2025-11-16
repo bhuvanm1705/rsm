@@ -17,8 +17,8 @@ st.warning("If one server fails or rate-limits, try another.")
 
 SERVER_1 = "https://fddh9bwnsjk256ehwrn6wf.streamlit.app/"
 SERVER_2 = "https://dd8q9dvfkbj6hve9ujmjpe.streamlit.app/"
-SERVER_3 = "https://your-streamlit-app-3-url"
-SERVER_4 = "https://your-streamlit-app-4-url"
+SERVER_3 = "https://9gxv5sqnyxjo4upeyurpqj.streamlit.app/"
+SERVER_4 = "https://bucjbslu4xlpqeuiy8j4hx.streamlit.app/"
 
 
 # -------------------------
@@ -51,4 +51,5 @@ with col4:
 st.write("---")
 st.info("Use any of the four servers. Each runs independently with its own API key.")
     
+
 
