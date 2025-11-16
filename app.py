@@ -6,7 +6,6 @@ st.title("🚦 Road Safety GPT – Multi-Server Access")
 st.write("""
 To ensure reliable access even if one server is overloaded,
 four independent Road Safety GPT servers are available.
-Each server runs on a separate Groq API key.
 """)
 
 st.warning("If one server fails or rate-limits, try another.")
@@ -50,5 +49,6 @@ with col4:
 
 # Footer
 st.write("---")
-st.info("Use any of the four servers. Each runs independently with its own Groq API key.")
+st.info("Use any of the four servers. Each runs independently with its own API key.")
     
+
